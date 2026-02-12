@@ -30,7 +30,7 @@
 - If we want feedback for specific portions we can reach out to TA (specific questions only, ex: "is criteria met on this issue"), over email. 
 
 
-- TODO:
+## TODO:
    - Ivan: working on Organizer issues
    - Noah: Working on User issues
    - Hassan: Working on Admin issues 
@@ -39,7 +39,7 @@
    - ToBeAssigned: Support as needed in other tasks? 
 
    - ALL: Review each others work + provide feedback (ensure requirements are met)
-      - Review Issues when completed
+      - Review Issues when completed (All labels included, good titles, acceptance criteria)
       - Review UI and storyboard creation
       - Review CRC cards
       - Ensure every requirement is added to Github
@@ -54,7 +54,7 @@
    - Begin recording meeting minutes in team wiki
    - emphasis on using Github for all collaboration
 
-- TODO (ALL):
+## TODO (ALL):
    - Create Project Board similar to example
    - Get started on creating issues for the user stories for feedback in next meeting
    - Can create UI mockup for feedback, to discuss storyboards next meeting
