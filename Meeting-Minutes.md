@@ -36,7 +36,7 @@
    - Hassan: Working on Admin issues 
    - Jaylin: to try figma for UI diagrams, work on new UI, create storyboard draft to review with team
    - ToBeAssigned: Create CRC cards
-   - ToBeAssigned: Support as needed in other tasks? 
+   - ToBeAssigned: Support as needed in other tasks? -> can edit to make more concrete task description
 
    - ALL: Review each others work + provide feedback (ensure requirements are met)
       - Review Issues when completed (All labels included, good titles, acceptance criteria)
