@@ -1,3 +1,49 @@
+# Feb 11, 2026
+- Housekeeping:
+   - Marks are based off of individual contribution per meeting check in, at the beginning of meetings next week we will start by sharing individual contributions. 
+
+- Issues feedback: 
+   - Include a small descriptor in title of the US issue entry.
+   - If referencing another user issue, mention the US number in the acceptance criteria.
+   - Sub-issues to include would be directly related issues such as "make change ... to UI".
+
+- UI Feedback:
+   - Icons on UI are helpful, continue to include them (ex. Profile icon on current draft)
+   - Maintain consistent colouring
+   - marks for UI/storyboard are based off if all user story numbers are represented in the story board. 
+   - TA prefers figma tool style UI (rather than draw.io), but as long as consistent it will not be deducted. 
+   - Suggestion: "hamburger style UI" -> add a top bar to switch between current and past events on the events page, rather than keeping it in profile section
+   - profile page is cluttered, use boxes for different sections. 
+
+- Story boards:
+   - user story numbers on the story board need to be included to indicate where each US is addressed. 
+   - draw arrows between different screens to show what each click would do, so include labeled transitions. 
+   - divide story board by categories like entrant 
+
+- Other TODO:
+   - list of all user stories that we will write the code for in part three. Can add label "Halfwaypoint", and can put list in wiki. 
+      - at least 40% of stories need to be chosen
+      - mix of risk levels included
+      - choose based on importance to utility (need database, create event etc.)
+   - Need to have CRC Cards
+
+- If we want feedback for specific portions we can reach out to TA (specific questions only, ex: "is criteria met on this issue"), over email. 
+
+
+- TODO:
+   - Ivan: working on Organizer issues
+   - Noah: Working on User issues
+   - Hassan: Working on Admin issues 
+   - Jaylin: to try figma for UI diagrams, work on new UI, create storyboard draft to review with team
+   - ToBeAssigned: Create CRC cards
+   - ToBeAssigned: Support as needed in other tasks? 
+
+   - ALL: Review each others work + provide feedback (ensure requirements are met)
+      - Review Issues when completed
+      - Review UI and storyboard creation
+      - Review CRC cards
+      - Ensure every requirement is added to Github
+
 # Feb 04, 2026
 - Initial meeting with TA
    - Demo of how to create issues in Github
@@ -12,5 +58,3 @@
    - Create Project Board similar to example
    - Get started on creating issues for the user stories for feedback in next meeting
    - Can create UI mockup for feedback, to discuss storyboards next meeting
-
-# Feb 11, 2026
