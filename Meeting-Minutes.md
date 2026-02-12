@@ -1,6 +1,6 @@
 # Feb 11, 2026
 - Housekeeping:
-   - Marks are based off of individual contribution per meeting check in, at the beginning of meetings next week we will start by sharing individual contributions. 
+   - Marks are based off of individual contribution per meeting check in, at the beginning of meetings next week we will start by sharing individual contributions. Individual marks will be given and combined with peer review at the end.
 
 - Issues feedback: 
    - Include a small descriptor in title of the US issue entry.
