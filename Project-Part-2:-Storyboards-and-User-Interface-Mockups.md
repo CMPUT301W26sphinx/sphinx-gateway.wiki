@@ -4,7 +4,7 @@ Deliverables for project part 2.
 User Interface Mockups of main dialogs with descriptions describing important elements. 
 
 ## Entrant
-![Entrant Open](/doc/00-EntrantOpen.PNG)
+![Entrant Open](sphinx-gateway/doc/00-EntrantOpen.PNG)
 
 ![Entrant Profile](doc/01-EntrantProfile.PNG)
 
