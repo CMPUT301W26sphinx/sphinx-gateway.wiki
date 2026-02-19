@@ -6,7 +6,7 @@ User Interface Mockups of main dialogs with descriptions describing important el
 ## Entrant
 ![Entrant Open](sphinx-gateway/doc/00-EntrantOpen.PNG)
 
-![Entrant Profile](doc/01-EntrantProfile.PNG)
+![Entrant Profile](/doc/01-EntrantProfile.PNG)
 
 ![Entrant QR](doc/02-EntrantQR.PNG)
 
