@@ -1,3 +1,0 @@
-# CRC Cards
-
-![alt](url)
