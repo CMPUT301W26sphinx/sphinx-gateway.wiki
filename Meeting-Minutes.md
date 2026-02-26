@@ -31,14 +31,21 @@ About 7 story points each week, changes based on added additional tasks.
 
 - Jaylin:
    - Update figma UI and Story Boards as needed. 
-- Noah:
+   - Choose task. 
+- Noah: 
+   - integration. 
 - Ivan:
 - Bryan: 
+   - Going to start trying to set up firebase
 - Hammad: 
-- Hassan:  
+   - integration.
+- Hassan: 
+   - integration. 
 
 - ALL: 
+   - Assign one user story each and decide how to split after 
    - Let Jaylin know about any changes we have added to UI and Storyboard 
+   - assign uml parts and storie afterwards. 
 
 # Feb 11, 2026
 - Housekeeping:
