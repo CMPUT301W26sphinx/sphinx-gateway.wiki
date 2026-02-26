@@ -1,3 +1,45 @@
+# Feb 25, 2026
+- Initial Questions
+   - Better UI, automatically an entrant and can switch
+      - New US will have organizer as an entrant
+      - Will need to reconsider reusing UI for both 
+   - Meeting notes count as sprint deliverable
+   - recommendation on how to split tasks: consider team mate strengths and learning goals. Front-end/back-end (make sub-issues for UI if this is how we do it, to show completion), or issue by issue, admin/notifs/maps split into sections. Benefit of one person in charge on integration into main. 
+**All of our work should be reflected in the github.** 
+   - Make issues for tasks like "make UML" if want more concrete recordings. 
+
+- Requirements:
+   - project in repo
+   - US are assigned
+   - Firebase is set up (earlier the bester)
+   - Use UI/Model/Database type organization
+   - Use code documentation, author name, TODO list (what's left in that file), use a version number
+   - When you finish, use a PR, someone can suggest before it is accepted
+   - Tests, do one for each class
+   - **Code, tests, comments**
+   - Have specific branches (feature branches), when you close the issue, PR put up.
+      - Reviewers should check for comments and for test cases added
+   - commits should be small with good messages in them. 
+
+- TA Feedback:
+  - Assign US, clone repository, make progress on the code. 
+
+## Week 1 Sprint Project Part 2
+About 7 story points each week, changes based on added additional tasks. 
+
+# TODO:
+
+- Jaylin:
+   - Update figma UI and Story Boards as needed. 
+- Noah:
+- Ivan:
+- Bryan: 
+- Hammad: 
+- Hassan:  
+
+- ALL: 
+   - Let Jaylin know about any changes we have added to UI and Storyboard 
+
 # Feb 11, 2026
 - Housekeeping:
    - Marks are based off of individual contribution per meeting check in, at the beginning of meetings next week we will start by sharing individual contributions. Individual marks will be given and combined with peer review at the end.
