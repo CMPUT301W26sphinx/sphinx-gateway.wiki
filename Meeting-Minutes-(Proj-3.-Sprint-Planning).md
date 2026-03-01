@@ -26,26 +26,31 @@
 
 ## Week 1 Sprint Project Part 2
 About 7 story points each week, changes based on added additional tasks. 
+- Firebase should be started. 
+- Decided on how to split up workload. 
 
 # TODO:
 
 - Jaylin:
-   - Update figma UI and Story Boards as needed. 
-   - Choose task. 
+   - (Ongoing task) Update figma UI and Story Boards as needed. 
 - Noah: 
-   - integration. 
-- Ivan:
+   - (Ongoing task) integration of PR. (Review and allow changes to the main branch, look for code doc, test cases, working version) 
 - Bryan: 
    - Going to start trying to set up firebase
+   - To share the draw.io file to all group members
 - Hammad: 
-   - integration.
+   - (Ongoing task) integration of PR. (Review and allow changes to the main branch, look for code doc, test cases, working version) 
 - Hassan: 
-   - integration. 
+   - (Ongoing task) integration of PR. (Review and allow changes to the main branch, look for code doc, test cases, working version) 
+- Ivan 
+   - To create initial Android studio project. 
+
 
 - ALL: 
-   - Assign one user story each and decide how to split after 
+   - Assign and complete one user story each (by Feb 2)
+      - Then decide how we want to split the workload of the rest. Update Sprint notes here as needed.
    - Let Jaylin know about any changes we have added to UI and Storyboard 
-   - assign uml parts and storie afterwards. 
+   - Shared UML responsibilities. As we work on adding classes to the code, add them to UML
 
 # Feb 11, 2026
 - Housekeeping:
