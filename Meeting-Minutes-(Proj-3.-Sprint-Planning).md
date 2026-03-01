@@ -11,7 +11,7 @@
 - Requirements:
    - project in repo
    - US are assigned
-   - Firebase is set up (earlier the bester)
+   - Firebase is set up (earlier the better)
    - Use UI/Model/Database type organization
    - Use code documentation, author name, TODO list (what's left in that file), use a version number
    - When you finish, use a PR, someone can suggest before it is accepted
@@ -33,22 +33,28 @@ About 7 story points each week, changes based on added additional tasks.
 
 - Jaylin:
    - (Ongoing task) Update figma UI and Story Boards as needed. 
+   - US 01.06.02
 - Noah: 
    - (Ongoing task) integration of PR. (Review and allow changes to the main branch, look for code doc, test cases, working version) 
+   - US 01.02.01
 - Bryan: 
    - Going to start trying to set up firebase
    - To share the draw.io file to all group members
+   - 
 - Hammad: 
    - (Ongoing task) integration of PR. (Review and allow changes to the main branch, look for code doc, test cases, working version) 
+   - 
 - Hassan: 
    - (Ongoing task) integration of PR. (Review and allow changes to the main branch, look for code doc, test cases, working version) 
+   - 
 - Ivan 
    - To create initial Android studio project. 
+   - US 02.01.01
 
 
 - ALL: 
-   - Assign and complete one user story each (by Feb 2)
-      - Then decide how we want to split the workload of the rest. Update Sprint notes here as needed.
+   - Assign and complete one user story each (by Feb 2) (To be added to individual tasks above.)
+      - Then decide how we want to split the workload of the rest. Update Sprint notes here as needed. **(by Feb 2)**
    - Let Jaylin know about any changes we have added to UI and Storyboard 
    - Shared UML responsibilities. As we work on adding classes to the code, add them to UML
 
