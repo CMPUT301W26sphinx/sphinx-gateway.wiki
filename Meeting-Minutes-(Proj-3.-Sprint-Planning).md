@@ -12,7 +12,7 @@
    - project in repo
    - US are assigned
    - Firebase is set up (earlier the better)
-   - Use UI/Model/Database type organization
+   - Use UI/Model/Database type organization for Android studio code files
    - Use code documentation, author name, TODO list (what's left in that file), use a version number
    - When you finish, use a PR, someone can suggest before it is accepted
    - Tests, do one for each class
