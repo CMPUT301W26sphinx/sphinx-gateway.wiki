@@ -29,7 +29,7 @@ About 7 story points each week, changes based on added additional tasks.
 - Firebase should be started. 
 - Decided on how to split up workload. 
 
-# TODO:
+### TODO:
 
 - Jaylin:
    - (Ongoing task) Update figma UI and Story Boards as needed. 
