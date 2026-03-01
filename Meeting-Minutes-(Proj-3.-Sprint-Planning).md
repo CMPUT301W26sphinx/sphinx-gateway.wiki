@@ -23,6 +23,7 @@
 
 - TA Feedback:
   - Assign US, clone repository, make progress on the code. 
+  - Still reviewing Proj 2 submission.
 
 ## Week 1 Sprint Project Part 2
 About 7 story points each week, changes based on added additional tasks. 
