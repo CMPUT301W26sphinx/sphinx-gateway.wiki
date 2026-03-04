@@ -41,7 +41,7 @@ About 7 story points each week, changes based on added additional tasks.
 - Bryan: 
    - Going to start trying to set up firebase
    - To share the draw.io file to all group members
-   - Creating event framework
+   - QR Code US_01.06.01
 - Hammad: 
    - (Ongoing task) integration of PR. (Review and allow changes to the main branch, look for code doc, test cases, working version) 
    - 
