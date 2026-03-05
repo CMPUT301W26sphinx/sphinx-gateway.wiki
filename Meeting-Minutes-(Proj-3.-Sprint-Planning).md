@@ -36,9 +36,10 @@ ALL:
 - Assign US in project board as related to our tasks
 - Meeting on Friday (respond to invite)
 
-TA Feedback
+## TA Feedback
 - All share database responsibilities 
 - Images will need to be encoded and decoded to be added to the app through firestore. (to meet size requirements)
+- Make sure the work we do is better coordinated, work on communication
 
 # Feb 25, 2026
 - Initial Questions
