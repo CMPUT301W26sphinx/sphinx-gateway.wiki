@@ -1,7 +1,7 @@
 # March 04, 2026
 ## Progress and TODO (Sprint)
 
-Ivan
+Ivan:
 - Progress: 
    - worked on event class, and firebase integration. UI for entering text. 
 - Next week: 
@@ -41,6 +41,7 @@ Hammad:
 ALL:
 - Assign US in project board as related to our tasks
 - Meeting on Friday (respond to invite)
+- Review the halfway point
 
 ## TA Feedback
 - All share database responsibilities 
