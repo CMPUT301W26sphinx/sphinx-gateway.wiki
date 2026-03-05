@@ -1,3 +1,45 @@
+# March 04, 2026
+## Progress and TODO (Sprint)
+Ivan
+- Progress: 
+   - worked on event class, and firebase integration. UI for entering text. 
+- Next week: 
+   - finish event stuff, related events, javadoc comments, tests
+Bryan
+- Progress:
+   - set up firebase and link to repo. Problem creating delete event, but other implementations not in yet. Will log an issue to show work on database. Worked on UML.
+- Next Week: 
+   - Will work on QR code US next, already in progress. 
+Jaylin
+- Progress:
+   - basic updates to figma not done, will add to github soon. Waiting list US, and event details. UI for details page, firebase class, recommended organization. 
+- Next week:
+   - Add author comments
+   - Finish waitlist tests and move to next US. Finish updating the figma. 
+Noah, 
+- Progress:
+   - worked on US device ID and integration. Add comments and author name
+- Next week:
+   - User profile, edit information
+Hassan
+- Progress:
+   - Created and tested UI for admin US
+- Next week:
+   - Will integrate into the main branch, and work on the firebase part. 
+Hammad
+- Progress
+   - N/A, sick.
+- Next Week:
+   - Will work with Ivan on event display pages
+
+ALL:
+- Assign US in project board as related to our tasks
+- Meeting on Friday (respond to invite)
+
+TA Feedback
+- All share database responsibilities 
+- Images will need to be encoded and decoded to be added to the app through firestore. (to meet size requirements)
+
 # Feb 25, 2026
 - Initial Questions
    - Better UI, automatically an entrant and can switch
