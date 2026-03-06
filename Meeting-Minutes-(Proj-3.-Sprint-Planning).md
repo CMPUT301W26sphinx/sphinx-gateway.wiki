@@ -1,3 +1,15 @@
+# March 06, 2026 - Additional meet
+## Discuss Organization
+- 
+
+## Firebase Organization
+
+
+
+## Other TODO:
+- Review halfway goals
+- Review task split (make sure every assigned at least 3 issues)
+
 # March 04, 2026
 ## Progress and TODO (Sprint)
 
