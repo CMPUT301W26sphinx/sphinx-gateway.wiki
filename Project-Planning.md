@@ -2,6 +2,7 @@
 ***
 Events
 > Event ID
+
 >> Name of Event
 
 > > Description 
@@ -38,8 +39,11 @@ Entrants
 # Code Organization Plan 
 ***
 Main
+
 > Database (Modify firestore code)
+
 > Fragments (UI)
+
 > Model
 
 > > Events
@@ -47,6 +51,7 @@ Main
 > > Profiles
 
 > > > USER
+
 > > > > Organizer
 
 > > > > Admin
