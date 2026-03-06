@@ -1,9 +1,12 @@
 # Firebase Organization
 ***
 Events
+
 > Event ID
 
->> Name of Event
+> > Name of Event
+
+> > Organizer ID
 
 > > Description 
 
@@ -24,6 +27,7 @@ Events
 > > > Entrant ID
 
 Entrants
+
 > Entrant ID
 
 > > Name
@@ -47,8 +51,10 @@ Main
 > Model
 
 > > Events
+
 > > Profiles
-> > > USER
-> > > > Organizer
-> > > > Admin
+
+> > > Organizer
+
+> > > Admin
 
