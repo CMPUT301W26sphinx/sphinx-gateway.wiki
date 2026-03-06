@@ -3,14 +3,23 @@
 Events
 > Event ID
 > > Name of Event
+
 > > Description 
+
 > > Event start time
+
 > > Event Location
+
 > > Registration [Start, End]
+
 > > Capacity (optional)
-> > Waiting List 
+
+> > Waiting List
+ 
 > > > Entrant ID
+
 > > Registered List
+
 > > > Entrant ID
 
 Entrants
