@@ -2,7 +2,7 @@
 ***
 Events
 > Event ID
-> > Name of Event
+>> Name of Event
 
 > > Description 
 
@@ -24,13 +24,16 @@ Events
 
 Entrants
 > Entrant ID
+
 > > Name
+
 > > Email
+
 > > Phone Number
+
 
 (TODO) Add notification logs, images, etc 
 
-***
 
 # Code Organization Plan 
 ***
@@ -44,4 +47,3 @@ Main
 > > > > Organizer
 > > > > Admin
 
-***
