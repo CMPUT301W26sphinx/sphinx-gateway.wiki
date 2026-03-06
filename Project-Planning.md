@@ -37,13 +37,17 @@ Entrants
 
 # Code Organization Plan 
 ***
-Main
+>Main
 > Database (Modify firestore code)
 > Fragments (UI)
 > Model
+
 > > Events
+
 > > Profiles
+
 > > > USER
 > > > > Organizer
+
 > > > > Admin
 
