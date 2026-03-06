@@ -47,12 +47,8 @@ Main
 > Model
 
 > > Events
-
 > > Profiles
-
-> > > User
-
+> > > USER
 > > > > Organizer
-
 > > > > Admin
 
