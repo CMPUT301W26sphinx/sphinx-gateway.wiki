@@ -50,7 +50,7 @@ Main
 
 > > Profiles
 
-> > > USER
+> > > User
 
 > > > > Organizer
 
