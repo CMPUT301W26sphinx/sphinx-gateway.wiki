@@ -21,6 +21,9 @@ Entrants
   - Name
   - Email
   - Phone Number
+  - Events joined
+  - Notification Preference
+  - Notification
 
 
 **(TODO) Add notification logs, images, etc **
