@@ -34,6 +34,7 @@ Entrants
 Main
 - Database (Modify firestore code)
 - Fragments (UI)
+- Activity (ADDED NEW ONE!)
 - Model
   - Events
   - Profiles
