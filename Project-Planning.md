@@ -34,8 +34,8 @@ Entrants
 Main
 - Database (Modify firestore code)
 - Fragments (UI)
--  Model
-> - Events
+- Model
+  - Events
   - Profiles
     - Organizer
     - Admin
