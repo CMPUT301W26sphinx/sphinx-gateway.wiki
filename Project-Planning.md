@@ -32,12 +32,14 @@ Entrants
 # Code Organization Plan 
 ***
 Main
-- Database (Modify firestore code)
-- Fragments (UI)
-- Activity (ADDED NEW ONE!)
-- Model
-  - Events
-  - Profiles
-    - Organizer
-    - Admin
+- database (Modify firestore code)
+- UI
+  - fragments
+  - activity
+  - adapters
+- model
+  - events
+  - profiles
+    - organizer
+    - admin
 
