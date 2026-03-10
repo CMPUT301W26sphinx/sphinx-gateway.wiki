@@ -12,16 +12,16 @@ Events
   -  Capacity (optional)
   - Waiting List
     - Entrant ID
-  - Registered List
-    - Entrant ID
+      - Status: (1-Waitlist, 2-Invited, 3-Registerd, 4-Cancelled/Rejected)
+      - Device Location
 
 Entrants
 
 - Entrant ID
   - Name
   - Email
-  - Phone Number
-  - Events joined
+  - Phone Number (Optional)
+  - Events joined/history
   - Notification Preference
   - Notification
 
