@@ -2,18 +2,18 @@
 ***
 Events
 
-- Event ID
-  - Name of Event
-  -  Organizer ID
+- EventID
+  - EventName
+  -  OrganizerID
   - Description 
-  -  Event start time
-  -  Event Location
-  - Registration [Start, End]
-  -  Capacity (optional)
-  - Waiting List
-    - Entrant ID
-      - Status: (1-Waitlist, 2-Invited, 3-Registerd, 4-Cancelled/Rejected)
-      - Device Location
+  -  EventStartTime
+  -  EventLocation
+  - Registration -> [Start, End]
+  -  Capacity -> (optional)
+  - EntrantList
+    - EntrantID
+      - Status -> (1-Waitlist, 2-Invited, 3-Registerd, 4-Cancelled/Rejected)
+      - DeviceLocation
 
 Entrants
 
