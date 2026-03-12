@@ -1,3 +1,69 @@
+# March 11, 2026
+## TA Feedback
+- UML should be smaller requirement. 
+- Sprint planning, need to submit a link to the wiki
+- UI can link to the part 2 (no issues) It's okay to deviate from the diagrams a little bit. Can remove the log in pages
+- 2,3,4 deliverables the most important
+  - Good to have author names, but as long as some docs, the mark will count
+  - Don't need comments for getters/setters or variable names
+  - May need someone write the UI tests (Lab 7?)
+  - Commits should be small
+  - Should have checks to prevent crashes (code quality)
+- Admin Uid - can be hardcoded. 
+- Organizer
+  - separate the view s.t. 
+  - no log in
+  - entrants are always an organizer
+- filters
+  - based on dates
+  - anything in the database
+- demo:
+  - demo features that have a specific US
+  - 5pm
+  - Merge everything
+  - Make sure it is runnable, keep a running copy on our device.
+
+- Demo 5pm next week, Hammad joining online.
+
+## Progress and TODO (Sprint)
+Noah:
+- Progress: 
+  - Profile edit US, and the firebase code for profile information. 
+- TODO:
+  - Polish the UI to match the figma diagrams
+
+Bryan:
+- Progress: 
+  - Handles some integration. Navigation UI bar. QR code working. Lottery in progress.
+- TODO:
+  - Working on notifications
+
+Jaylin:
+- Progress:
+  - Finished switching to one list entrant list with status.
+- TODO:
+  - Finish filling in the placeholders with event data, working with Ivan
+
+Ivan:
+- Progress:
+  - Create events
+- TODO:
+  - Working on populating event data into UI
+Hassan:
+- Progress:
+  - Admin functionality
+  - Admin work. 
+  - Remove events
+  - filtering functionality
+- TODO:
+  - Will finish remove profiles.
+
+Hammad: 
+- Progress:
+  - Worked on Entrant browse events, browse the list 
+- TODO:
+  -  
+
 # March 06, 2026 - Additional meet
 - Defined code organization, done
 - Decided on firebase organization, done
