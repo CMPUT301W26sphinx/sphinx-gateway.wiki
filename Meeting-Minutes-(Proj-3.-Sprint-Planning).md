@@ -34,15 +34,19 @@ Noah:
 
 Bryan:
 - Progress: 
-  - Handles some integration. Navigation UI bar. QR code working. Lottery in progress.
+  - Handled some firebase integration. 
+  - Main Navigation UI bar. 
+  - QR code working.
 - TODO:
   - Working on notifications
+  - Commiting lottery system work
 
 Jaylin:
 - Progress:
   - Finished switching to one list entrant list with status.
 - TODO:
   - Finish filling in the placeholders with event data, working with Ivan
+  - Finish test, possibly a UI test
 
 Ivan:
 - Progress:
