@@ -1,9 +1,9 @@
 # March 11, 2026
 ## TA Feedback
-- UML should be smaller requirement. 
+- UML is a smaller requirement. 
 - Sprint planning, need to submit a link to the wiki
 - UI can link to the part 2 (no issues) It's okay to deviate from the diagrams a little bit. Can remove the log in pages
-- 2,3,4 deliverables the most important
+- **2,3,4 deliverables the most important**
   - Good to have author names, but as long as some docs, the mark will count
   - Don't need comments for getters/setters or variable names
   - May need someone write the UI tests (Lab 7?)
