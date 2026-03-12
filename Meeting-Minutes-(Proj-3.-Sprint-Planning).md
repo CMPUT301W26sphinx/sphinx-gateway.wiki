@@ -46,9 +46,10 @@ Jaylin:
 
 Ivan:
 - Progress:
-  - Create events
+  - Create events pages
 - TODO:
-  - Working on populating event data into UI
+  - 
+
 Hassan:
 - Progress:
   - Admin functionality
