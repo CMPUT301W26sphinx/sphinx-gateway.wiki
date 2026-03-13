@@ -1,6 +1,10 @@
 Deliverable 7
 Deliverables for project part 3. 
 
+**UPDATES**
+- removed log in page
+- merge Entrant/Organizer
+
 # UI
 User Interface Mockups of main dialogs with descriptions describing important elements. 
 
