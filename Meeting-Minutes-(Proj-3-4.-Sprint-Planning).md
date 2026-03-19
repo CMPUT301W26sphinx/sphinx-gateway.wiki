@@ -2,7 +2,7 @@
 ## Demo Feedback
 - Add bottom navigation option for organizer UI, to allow equal accessibility for entrant/organizer tasks/goals
 - Add a way to switch between Admin/EntrantOrganizer roles
-- Consider using a map for values in the db so it is more readable
+- Consider using a map for ID's in the db so it is more readable
 
 ## TODO:
 - ALL: 
