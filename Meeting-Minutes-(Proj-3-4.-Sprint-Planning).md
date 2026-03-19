@@ -6,7 +6,7 @@
 
 ## TODO:
 - ALL: 
-   - Pick about 6-7 US each, assign on project board, ideally everything assigned by end of week (All newly released issues are included on the project board)
+   - Pick about 6-7 US each, assign on project board, ideally everything assigned by end of week (All newly released issues are already added to the project board)
    - Begin work on items, to discuss further at next meeting/as work begins
 
 # March 11, 2026
