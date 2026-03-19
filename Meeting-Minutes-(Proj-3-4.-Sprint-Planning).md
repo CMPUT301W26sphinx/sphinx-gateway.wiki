@@ -1,3 +1,14 @@
+# March 18, 2026
+## Demo Feedback
+- Add bottom navigation option for organizer UI, to allow equal accessibility for entrant/organizer tasks/goals
+- Add a way to switch between Admin/EntrantOrganizer roles
+- Consider using a map for values in the db so it is more readable
+
+## TODO:
+- ALL: 
+   - Pick about 6-7 US each, assign on project board, ideally everything assigned by end of week (All newly released issues are included on the project board)
+   - Begin work on items, to discuss further at next meeting/as work begins
+
 # March 11, 2026
 ## TA Feedback
 - UML is a smaller requirement. 
