@@ -10,6 +10,8 @@ events
     - registrationStartDate: int
     - title: str
     - waitingListCount: int
+    - privateEvent: boolean (BRAND NEW!!!)
+    - closedEvent: boolean (BRAND NEW!!!)
   - collections:
     - EntrantList
       - entrantID
