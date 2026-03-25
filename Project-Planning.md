@@ -1,32 +1,49 @@
 # Firebase Organization
 ***
-Events
+events
+- eventID
+  - fields:
+    - capacity: int
+    - description: str
+    - eventId: str
+    - registrationEndDate: int
+    - registrationStartDate: int
+    - title: str
+    - waitingListCount: int
+  - collections:
+    - EntrantList
+      - entrantID
+    - comments
+      - commentID
+        - text: str
+        - timestamp: Timestamp
+        - userID: str
+        - userName: str
+    - organizers
+      - userID
 
-- EventID
-  - EventName
-  -  OrganizerID
-  - Description 
-  -  EventStartTime
-  -  EventLocation
-  - Registration -> [Start, End]
-  -  Capacity -> (optional)
-  - EntrantList
-    - EntrantID
-      - Status -> (1-Waitlist, 2-Invited, 3-Registerd, 4-Cancelled/Rejected)
-      - DeviceLocation
+users
+- userID
+  - fields:
+    - email: str
+    - firstName: str
+    - lastName: str
+    - notification: str
+    - notificationPreference: bool
+    - phoneNumber: str?
+    - profileID: str (same as userID?)
+  - collections:
+    - events
+      -eventID
 
-Entrants
+logs_notification
+- logID
+  - EntrantID: str
+  - EventID: str
+  - Message: str
+  - Time: Timestamp
 
-- Entrant ID
-  - Name
-  - Email
-  - Phone Number (Optional)
-  - Events joined/history
-  - Notification Preference
-  - Notification
-
-
-**(TODO) Add notification logs, images, etc **
+**(TODO) Add images, etc **
 
 
 # Code Organization Plan 
