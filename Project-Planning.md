@@ -34,7 +34,7 @@ users
     - profileID: str (same as userID?)
   - collections:
     - events
-      -eventID
+      - eventID
 
 logs_notification
 - logID
