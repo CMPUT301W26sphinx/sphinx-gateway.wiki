@@ -1,3 +1,11 @@
+# March 25, 2026
+- Jaylin: Working on building the UI pages for view entrant list. Added all new US to proj board. Upcoming: Will finish UI, functionality for the list, and begin working on the entrant history pages, and csv download US. 
+- Noah: Implemented adding comments and related ui changes. Upcoming: Will add other comment functions for related US
+- Bryan: Worked on notification system and updating plans for how to integrate in the new US. Upcoming: finish notification systems, including related ui, chosen entrant notification, and the adding of replacment applicants
+- Ivan: worked on code for private and public events. Upcoming: coorganizer set up
+- Hassan: completion of admin work flow, filler for when images are implemented. Upcoming: finish del profile and work on image upload?
+- Hammad: Not able to attend, worked on the organizer array adapter for new updates based on demo feedback. upcoming: to be assigned geo location
+
 # March 18, 2026
 ## Demo Feedback
 - Add bottom navigation option for organizer UI, to allow equal accessibility for entrant/organizer tasks/goals
