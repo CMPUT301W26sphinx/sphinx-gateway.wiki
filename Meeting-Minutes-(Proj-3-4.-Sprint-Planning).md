@@ -1,6 +1,13 @@
 # April 01, 2026
 ## TA feedback
 - few tests, add database tests
+Demo: 
+- 1 min for set up, 3 min to present. 
+- Run on two machines. 
+- Prepare videos of the app for if emulator fails. 
+- not everyone needs to speak, TA is okay with it, to save demo quality
+- can do a skit to sell the app
+- just show a couple highlights. build a story around those, don't just show all the screens. Do show comments (show we got the new US implemented)
 
 ## TODO:
 - Noah: Done comments. Upcoming: Search bar? Coordinate with Hassan and Ivan. 
