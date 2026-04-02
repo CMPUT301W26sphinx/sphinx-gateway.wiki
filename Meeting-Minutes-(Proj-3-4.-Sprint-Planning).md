@@ -1,3 +1,16 @@
+# April 01, 2026
+## TA feedback
+- few tests, add database tests
+
+## TODO:
+- Noah: Done comments. Upcoming: Search bar? Coordinate with Hassan and Ivan. 
+- Jaylin: major UI all completed, export csv. Upcoming: Find a way to open the csv. 
+- Bryan: Lottery and notification complete. working with Ivan on events. Upcoming: 
+- Ivan: coorganizers set up, private event + invite logic. edit registration. Upcoming: complete invite to waitlist for private
+- Hammad: showing map is complete. Organizer adapter. Upcoming: add markers, commit map changes branch. 
+- Hassan: images functionality. Upcoming: work on compression?
+- ALL: address pt 3 feedback (will receive today)
+
 # March 25, 2026
 - Jaylin: Working on building the UI pages for view entrant list. Added all new US to proj board. Upcoming: Will finish UI, functionality for the list, and begin working on the entrant history pages, and csv download US. 
 - Noah: Implemented adding comments and related ui changes. Upcoming: Will add other comment functions for related US
