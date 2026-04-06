@@ -5,4 +5,7 @@ Sprint planning can be found in meeting minutes.
 
 # Updates to Story Board (7):
 
+<img width="1666" height="1222" alt="image" src="https://github.com/user-attachments/assets/c0551a2c-f773-41fe-bdc5-ab7128adb00f" />
+
+
 
